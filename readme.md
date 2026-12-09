@@ -71,6 +71,7 @@ This list is about the work around an agent rather than the agent itself: how a 
 - [Container Use](https://github.com/dagger/container-use) - A container and a branch per agent, so several can work on one project without colliding.
 - [Crystal](https://github.com/stravu/crystal) - A desktop app for parallel agent sessions in worktrees, to compare approaches (now Nimbalyst).
 - [Ruflo](https://github.com/ruvnet/ruflo) - Coordinates swarms of agents with shared memory around Claude Code and other agents.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents side by side in separate Docker containers and Git worktrees and gives each labeled GitHub issue a reviewable pull request.
 
 ## Agents in CI
 
